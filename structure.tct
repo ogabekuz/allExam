@@ -1,0 +1,67 @@
+├── src/
+│   ├── common/
+│   │   ├── guards/
+│   │   │   ├── jwt-auth.guard.ts
+│   │   │   └── roles.guard.ts
+│   │   ├── decorators/
+│   │   │   ├── roles.decorator.ts
+│   │   │   └── current-user.decorator.ts
+│   │   ├── enums/
+│   │   │   └── user-role.enum.ts
+│   │   └── types/
+│   │       └── response.interface.ts
+│   │
+│   ├── entities/
+│   │   ├── user.entity.ts
+│   │   ├── book.entity.ts
+│   │   ├── borrow.entity.ts
+│   │   └── book-history.entity.ts
+│   │
+│   ├── auth/
+│   │   ├── auth.controller.ts
+│   │   ├── auth.service.ts
+│   │   ├── auth.module.ts
+│   │   ├── dto/
+│   │   │   ├── login.dto.ts
+│   │   │   └── signup.dto.ts
+│   │   └── jwt.strategy.ts
+│   │
+│   ├── users/
+│   │   ├── users.controller.ts
+│   │   ├── users.service.ts
+│   │   ├── users.module.ts
+│   │   └── dto/
+│   │       ├── create-user.dto.ts
+│   │       └── update-user.dto.ts
+│   │
+│   ├── books/
+│   │   ├── books.controller.ts
+│   │   ├── books.service.ts
+│   │   ├── books.module.ts
+│   │   └── dto/
+│   │       ├── create-book.dto.ts
+│   │       ├── update-book.dto.ts
+│   │       └── book-filter.dto.ts
+│   │
+│   ├── borrows/
+│   │   ├── borrows.controller.ts
+│   │   ├── borrows.service.ts
+│   │   ├── borrows.module.ts
+│   │   └── dto/
+│   │       └── borrow-book.dto.ts
+│   │
+│   ├── statistics/
+│   │   ├── statistics.controller.ts
+│   │   ├── statistics.service.ts
+│   │   └── statistics.module.ts
+│   │
+│   ├── config/
+│   │   └── database.config.ts
+│   │
+│   ├── app.module.ts
+│   └── main.ts
+│
+├── .env
+├── package.json
+├── tsconfig.json
+└── nest-cli.json
